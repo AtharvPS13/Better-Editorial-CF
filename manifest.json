@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "CF Gemini Assistant",
+  "version": "1.0",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://codeforces.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://codeforces.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

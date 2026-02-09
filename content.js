@@ -2,7 +2,7 @@
  * CONFIGURATION
  */
 const CF_HANDLE = "Atharv_S_13"; 
-const GEMINI_API_KEY = "AIzaSyCllJKX61ZT3YPT78xYeQGSOCLF9uQo130"; 
+const GEMINI_API_KEY = ""; 
 
 // --- HELPER: Pure CSS/HTML Math Formatter ---
 // Converts $a_i$ to a<sub>i</sub> and $n^2$ to n<sup>2</sup> without LaTeX libraries
